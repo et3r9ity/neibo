@@ -88,16 +88,18 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <p>Kad jūs uzņemat attēlu, turot „+“, vēl pirms publicēšanas tiek izveidots melnraksts: fotoattēls, koordinātas, adrese, uzņemšanas laiks un veids (turot, ar kameru vai no galerijas). Fotoattēls tiek nosūtīts atpazīšanai (4. sadaļa). Rezultāts — kategorijas un apraksta ieteikums — tiek saglabāts melnrakstā. Publicēt vai ne, izlemjat jūs.</p>
 <p>Ja ieslēgta automātiskā publicēšana (Iestatījumi → „Automātiskā publicēšana“), droši atpazīts fotouzņēmums tiek publicēts pēc 5 sekundēm, ja vien jūs nenospiežat „Atcelt“. Automātisko publicēšanu var izslēgt.</p>
 <p>Pamats — līgums.</p>
-<h3>2.4. Publikāciju automātiskā pārbaude</h3>
-<p>Pirms publicēšanas virsrakstu, aprakstu un fotoattēlu automātiski pārbauda OpenAI moderācijas pakalpojums. Ja tas atrod nepieļaujamu saturu — piemēram, apvainojumus, draudus vai saturu 18+ —, publikācija netiek publicēta, un lietotne uzreiz norāda iemeslu. Komentāra teksts pirms nosūtīšanas tiek pārbaudīts tāpat; ja pārbaudes pakalpojums nav pieejams, komentārs tiek publicēts bez tās.</p>
+<h3>2.4. Publikāciju un profila automātiskā pārbaude</h3>
+<p>Pirms publicēšanas virsrakstu, aprakstu un fotoattēlu automātiski pārbauda OpenAI moderācijas pakalpojums. Ja tas atrod nepieļaujamu saturu — piemēram, apvainojumus, draudus vai saturu 18+ —, publikācija netiek publicēta, un lietotne uzreiz norāda iemeslu. Komentāra teksts pirms nosūtīšanas tiek pārbaudīts tāpat; ja pārbaudes pakalpojums nav pieejams, komentārs tiek publicēts bez tās. Ja publikācijas pārbaude nenotika (piemēram, pakalpojums nav pieejams) vai tekstu mainīja pēc tās, publikācija tiek saglabāta paslēpta: jūs to redzat, citi — ne, līdz pārbaude tiek veikta atkārtoti vai publikāciju atver moderators.</p>
+<p>Jaunu avatāru pārbauda tas pats pakalpojums: kamēr pārbaudes nav, citi redz iepriekšējo avatāru, bet, ja pakalpojums atrod nepieļaujamu attēlu, jaunais avatārs netiek uzlikts. Lietotājvārds tiek pārbaudīts pēc nepieļaujamu vārdu vārdnīcas (rupjības un apvainojumi krievu, latviešu un angļu valodā): šādu lietotājvārdu saglabāt nevar — izvēlieties citu.</p>
 <p>Pamats — leģitīmās intereses: aizsargāt cilvēkus un pakalpojumu no nelikumīga un aizskaroša satura. Ja uzskatāt, ka pārbaude kļūdījās, rakstiet uz <a href="mailto:hello@neibo.lv">hello@neibo.lv</a> — lēmumu pārskatīs cilvēks.</p>
 <h3>2.5. Sūdzības, bloķēšana un liegums</h3>
 <ul>
-<li><strong>Sūdzība.</strong> Jūs varat iesniegt sūdzību par publikāciju. Mēs saglabājam, kas iesniedza sūdzību, par kuru publikāciju, iemeslu un laiku. Autors neuzzina, kas par viņu sūdzējās.</li>
+<li><strong>Sūdzība.</strong> Jūs varat iesniegt sūdzību par cita cilvēka publikāciju, komentāru vai profilu. Mēs saglabājam, kas iesniedza sūdzību, par ko, iemeslu un laiku, bet sūdzībai par profilu — arī lietotājvārdu sūdzības brīdī. Autors neuzzina, kas par viņu sūdzējās.</li>
 <li><strong>Paslēpšana pēc sūdzībām.</strong> Ja par publikāciju sūdzējušies divi dažādi konti, kas izveidoti vairāk nekā pirms diennakts, tā tiek paslēpta līdz moderatora lēmumam.</li>
 <li><strong>Moderācija.</strong> Sūdzības izskata moderatori — Neibo komandas cilvēki. Par jaunu sūdzību viņi saņem ziņu Telegram (4. sadaļa).</li>
 <li><strong>Bloķēšana.</strong> Jūs varat bloķēt citu cilvēku: viņa publikācijas un komentāri jums vairs nebūs redzami. Viņš par to neuzzina.</li>
 <li><strong>Liegums.</strong> Par Lietošanas noteikumu pārkāpumu moderators var aizliegt kontam publicēt, komentēt un pievienot reakcijas.</li>
+<li><strong>Profila atiestatīšana.</strong> Ja lietotājvārds vai avatārs pārkāpj Lietošanas noteikumus, moderators var atiestatīt lietotājvārdu (nākamajā pieteikšanās reizē jūs izvēlēsieties jaunu) un noņemt avatāru.</li>
 </ul>
 <p>Pamats — leģitīmās intereses (kārtība un drošība pakalpojumā) un juridisks pienākums: izskatīt paziņojumus par nelikumīgu saturu (DSA 16. pants).</p>
 <h3>2.6. Darbības lietotnē</h3>
@@ -148,14 +150,15 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <ul>
 <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapūra) — datubāze, pieteikšanās, failu krātuve un servera funkcijas. Dati tiek glabāti ES, Frankfurtē (Vācija).</li>
 <li><strong>Google Gemini</strong> (Google Cloud EMEA Limited, Īrija) — fotouzņēmuma atpazīšana un publikāciju tulkošana. Atpazīšana — tikai ar jūsu atļauju: to jautā pirms pirmā uzņēmuma, atsaukt var Iestatījumos → „Fotoattēlu atpazīšana“. Saņem samazinātu fotoattēlu (līdz 1024 punktiem garākajā malā), vietējo uzņemšanas laiku un adresi; atdod kategorijas un apraksta ieteikumu. Tulkošana — pēc pieskāriena „Rādīt tulkojumu“: saņem publikācijas virsrakstu un aprakstu bez fotoattēla un bez ziņām par autoru; atdod tulkojumu. Google neizmanto šos datus savu produktu uzlabošanai un glabā pieprasījumus līdz 55 dienām tikai ļaunprātīgas izmantošanas atklāšanai.</li>
-<li><strong>OpenAI</strong> (OpenAI Ireland Ltd., Īrija) — publikāciju un komentāru automātiskā pārbaude. Saņem publikācijas virsrakstu, aprakstu un fotoattēlu, komentāra tekstu. Saskaņā ar OpenAI noteikumiem pārbaudes pieprasījumi netiek glabāti un netiek izmantoti modeļu apmācībai.</li>
+<li><strong>OpenAI</strong> (OpenAI Ireland Ltd., Īrija) — publikāciju, komentāru un avatāru automātiskā pārbaude. Saņem publikācijas virsrakstu, aprakstu un fotoattēlu, komentāra tekstu, jaunā avatāra attēlu. Saskaņā ar OpenAI noteikumiem pārbaudes pieprasījumi netiek glabāti un netiek izmantoti modeļu apmācībai.</li>
 <li><strong>Brevo</strong> (Brevo SAS, Francija) — pieteikšanās, e-pasta apstiprināšanas un paroles atiestatīšanas vēstules. Saņem e-pasta adresi un vēstules tekstu. Sūtītājs — no-reply@neibo.lv.</li>
 <li><strong>Expo</strong> (650 Industries, Inc., ASV) — lietotnes atjauninājumu un paziņojumu tālrunī piegāde. Atjauninājumiem saņem 2.9. sadaļā minētās tehniskās ziņas; paziņojumiem — tālruņa marķieri, paziņojuma virsrakstu un tekstu (publikācijas kategorija, nosaukums un iela) un nodod tos Apple vai Google.</li>
-<li><strong>Telegram</strong> (Telegram Messenger Inc.) — ziņa moderatoriem par jaunu sūdzību: sūdzības iemesls, publikācijas virsraksta sākums (līdz 80 rakstzīmēm) un laiks. Cilvēku identifikatori netiek nodoti.</li>
+<li><strong>Telegram</strong> (Telegram Messenger Inc.) — ziņa moderatoriem par jaunu sūdzību: sūdzības iemesls, publikācijas virsraksta sākums (līdz 80 rakstzīmēm; sūdzībai par komentāru — tās publikācijas, pie kuras tas atstāts; sūdzībai par profilu virsraksta nav) un laiks. Cilvēku identifikatori netiek nodoti.</li>
 <li><strong>OpenStreetMap Foundation</strong> (Lielbritānija) — ielas nosaukums pēc publikācijas vietas koordinātām (pakalpojums Nominatim). Pieprasījums tiek sūtīts no mūsu servera: OpenStreetMap saņem tikai koordinātas, bez jūsu datiem.</li>
 <li><strong>Apple</strong> — karte Apple Maps (kartes redzamā daļa) un sistēmas adreses meklēšana pēc koordinātām, rezerves veids, kā uzzināt adresi. Piesakoties ar Apple — pieteikšanās un piekļuves atsaukšana, dzēšot kontu (7. sadaļa). Paziņojumu piegāde uz iPhone (Apple Push Notification service).</li>
 <li><strong>Google</strong> — pieteikšanās ar Google, ja to izvēlējāties; paziņojumu piegāde uz Android (Firebase Cloud Messaging).</li>
 <li><strong>Navigācijas lietotnes</strong> (Apple Maps, Google Maps, Waze) — tikai tad, kad nospiežat „Maršruts“. Saņem galamērķa koordinātas un tālāk darbojas pēc saviem noteikumiem.</li>
+<li><strong>Ziņas no atklātiem avotiem</strong> (pašlaik — Rīgas domes vietne riga.lv) jūsu datus nesaņem: ziņas virsrakstu un īso tekstu paņem mūsu serveris, plūsmā un kartē ziņa ir ar saiti uz oriģinālu. Atverot saiti, avota vietne atveras pārlūkā un darbojas pēc saviem noteikumiem.</li>
 <li><strong>Valsts iestādes</strong> — tikai tad, ja to prasa likums: pēc tiesas vai policijas pieprasījuma vai ja publikācija liecina par draudiem cilvēku dzīvībai vai drošībai (DSA 18. pants).</li>
 </ul>
 <p>Apple un Google pieteikšanās laikā, navigācijas lietotnes un Telegram apstrādā datus pēc saviem noteikumiem un paši par tiem atbild.</p>
@@ -178,10 +181,11 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <li><strong>Publicētas publikācijas melnraksts</strong> — kamēr pastāv konts.</li>
 <li><strong>Melnraksta fotoattēls, kas nav ne publicēts, ne atcelts</strong>, — tiek dzēsts kopā ar melnrakstu tajā pašā naktī.</li>
 <li><strong>Dzēstas publikācijas fotoattēls</strong> un citi attēli, kas vairs nav saistīti ne ar vienu ierakstu, — tiek automātiski dzēsti nakts tīrīšanā, parasti jau pirmajā naktī; ja šādu attēlu ir daudz, — dažu nakšu laikā.</li>
-<li><strong>Moderācijas žurnāls</strong> (publikācijas un komentāri): atļautajiem teksts un fotoattēls tiek dzēsti pēc 30 dienām, bet ieraksts — pēc 90 dienām. Noraidītajiem momentuzņēmums — teksts un fotoattēls, ko augšupielādēja pats autors, — tiek glabāts 6 mēnešus kā lēmuma pamats.</li>
+<li><strong>Moderācijas žurnāls</strong> (publikācijas, komentāri un avatāri): atļautajiem teksts un fotoattēls tiek dzēsti pēc 30 dienām, bet ieraksts — pēc 90 dienām. Noraidītajiem momentuzņēmums — teksts un fotoattēls, ko augšupielādēja pats autors, — tiek glabāts 6 mēnešus kā lēmuma pamats.</li>
 <li><strong>Atpazīšanas žurnāls</strong> (kurš un kad sūtīja fotouzņēmumu atpazīšanai, modelis, pieprasījuma apjoms; bez fotoattēla un teksta) — 90 dienas.</li>
 <li><strong>Tulkošanas žurnāls</strong> (kurš un kad tulkoja, modelis, pieprasījuma apjoms; bez teksta un bez norādes, kuru publikāciju) — 90 dienas.</li>
 <li><strong>Paziņojumi tālrunī:</strong> marķieris, valoda, tālruņa veids un aptuvenā apkaime — kamēr paziņojumi ir ieslēgti; tie tiek dzēsti, kad paziņojumus izslēdzat vai izrakstāties no konta. Apkaime, kas nav atjaunināta 30 dienas, tiek dzēsta. Nosūtīto paziņojumu žurnāls — 48 stundas.</li>
+<li><strong>Sūdzības par profilu</strong> — kamēr pastāv abi konti: tās tiek dzēstas kopā ar tā kontu, kurš sūdzējās, vai tā, par kuru sūdzējās.</li>
 <li><strong>Citu cilvēku sūdzības par jūsu publikācijām</strong> — bez termiņa; dzēšot jūsu kontu, no tām tiek izdzēsts jūsu identifikators un publikācijas virsraksts.</li>
 <li><strong>Pakalpojumu sniedzēju žurnāli:</strong> servera pieprasījumi Supabase — 7 dienas; vēstuļu žurnāls Brevo — 1 mēnesis, vēstuļu teksti netiek saglabāti; atpazīšanas un tulkošanas pieprasījumi Google — līdz 55 dienām; Expo un OpenStreetMap — pēc to noteikumiem, termiņu tie nenorāda.</li>
 </ul>
@@ -221,7 +225,8 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <p>Mēs atbildam mēneša laikā. Ja pieprasījums ir sarežģīts, termiņu var pagarināt vēl par diviem mēnešiem — tad mēs par to paziņosim pirmā mēneša laikā. Laiks, kamēr gaidām jūsu atbildi uz apstiprinājuma vēstuli, termiņā neieskaitās.</p>
 <h2>10. Automatizēti lēmumi</h2>
 <ul>
-<li><strong>Publikāciju pārbaude</strong> (2.4. sadaļa) notiek automātiski: ja OpenAI atrod nepieļaujamu saturu, publikācija vai komentārs netiek publicēts.</li>
+<li><strong>Publikāciju un avatāra pārbaude</strong> (2.4. sadaļa) notiek automātiski: ja OpenAI atrod nepieļaujamu saturu, publikācija vai komentārs netiek publicēts, bet jaunais avatārs netiek uzlikts. Ja publikācijas pārbaude nenotika, līdz atkārtotai pārbaudei vai moderatora lēmumam publikācija citiem ir paslēpta.</li>
+<li><strong>Lietotājvārda pārbaude</strong> pēc nepieļaujamu vārdu vārdnīcas notiek automātiski: šādu lietotājvārdu saglabāt nevar, var izvēlēties citu.</li>
 <li><strong>Paslēpšana pēc sūdzībām</strong> (2.5. sadaļa) ir automātisks noteikums; galīgo lēmumu pieņem moderators.</li>
 <li><strong>Fotouzņēmuma atpazīšana</strong> tikai iesaka kategoriju un aprakstu; ko publicēt, izlemjat jūs.</li>
 </ul>

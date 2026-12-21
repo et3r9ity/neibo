@@ -88,16 +88,18 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <p>When you take a photo by holding “+”, a draft is created even before you post: the photo, coordinates, address, time and how the photo was taken (holding, camera or gallery). The photo is sent for recognition (section 4). The result — a suggested category and description — is saved in the draft. Whether to post is up to you.</p>
 <p>If auto-posting is on (Settings → “Auto-posting”), a confidently recognised photo is posted after 5 seconds unless you tap “Cancel”. You can turn auto-posting off.</p>
 <p>Legal basis — contract.</p>
-<h3>2.4. Automatic check of posts</h3>
-<p>Before a post is published, its title, description and photo are checked automatically by the OpenAI moderation service. If it finds unacceptable content — for example, insults, threats or 18+ content — the post is not published, and the app shows the reason straight away. The text of a comment is checked the same way before it is sent; if the checking service is unavailable, the comment goes out without the check.</p>
+<h3>2.4. Automatic check of posts and profiles</h3>
+<p>Before a post is published, its title, description and photo are checked automatically by the OpenAI moderation service. If it finds unacceptable content — for example, insults, threats or 18+ content — the post is not published, and the app shows the reason straight away. The text of a comment is checked the same way before it is sent; if the checking service is unavailable, the comment goes out without the check. If the check of a post did not happen (for example, the service was unavailable) or the text was changed after it, the post is saved hidden: you can see it, others cannot, until the check passes on a retry or a moderator opens the post.</p>
+<p>A new avatar is checked by the same service: until it is checked, others see your previous avatar, and if the service finds the image unacceptable, the new avatar is not set. Your nickname is checked against a list of unacceptable words (swearing and insults in Russian, Latvian and English): such a nickname cannot be saved — choose another one.</p>
 <p>Legal basis — legitimate interests: protecting people and the service from illegal and offensive content. If you think the check got it wrong, write to <a href="mailto:hello@neibo.lv">hello@neibo.lv</a> — a person will review the decision.</p>
 <h3>2.5. Reports, blocking and bans</h3>
 <ul>
-<li><strong>Report.</strong> You can report a post. We store who reported it, which post, the reason and the time. The author does not learn who reported them.</li>
+<li><strong>Report.</strong> You can report another person’s post, comment or profile. We store who reported it, what was reported, the reason and the time, and for a profile report also the nickname at the time of the report. The author does not learn who reported them.</li>
 <li><strong>Hiding after reports.</strong> If two different accounts created more than a day ago report a post, it is hidden until a moderator decides.</li>
 <li><strong>Moderation.</strong> Reports are reviewed by moderators — people from the Neibo team. They receive a Telegram message about each new report (section 4).</li>
 <li><strong>Blocking.</strong> You can block another person: you will no longer see their posts and comments. They are not told.</li>
 <li><strong>Ban.</strong> For breaking the Terms of Use, a moderator can stop an account from posting, commenting and reacting.</li>
+<li><strong>Profile reset.</strong> If a nickname or avatar breaks the Terms of Use, a moderator can reset the nickname (you will choose a new one the next time you sign in) and remove the avatar.</li>
 </ul>
 <p>Legal basis — legitimate interests (order and safety in the service) and legal obligation: handling notices of illegal content (Article 16 DSA).</p>
 <h3>2.6. Activity in the app</h3>
@@ -148,14 +150,15 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <ul>
 <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapore) — database, sign-in, file storage and server functions. The data is stored in the EU, in Frankfurt (Germany).</li>
 <li><strong>Google Gemini</strong> (Google Cloud EMEA Limited, Ireland) — photo recognition and translation of posts. Recognition — only with your permission: we ask before your first photo, and you can withdraw it in Settings → “Photo recognition”. Receives a downsized photo (up to 1024 pixels on the long side), the local time the photo was taken and the address; returns a suggested category and description. Translation — when you tap “Show translation”: receives the title and description of the post, without the photo and without anything about the author; returns the translation. Google does not use this data to improve its products and keeps requests for up to 55 days only to detect abuse.</li>
-<li><strong>OpenAI</strong> (OpenAI Ireland Ltd., Ireland) — automatic check of posts and comments. Receives the title, description and photo of a post, and the text of a comment. Under OpenAI’s terms, moderation requests are not stored and are not used to train models.</li>
+<li><strong>OpenAI</strong> (OpenAI Ireland Ltd., Ireland) — automatic check of posts, comments and avatars. Receives the title, description and photo of a post, the text of a comment and the image of a new avatar. Under OpenAI’s terms, moderation requests are not stored and are not used to train models.</li>
 <li><strong>Brevo</strong> (Brevo SAS, France) — sign-in, email confirmation and password reset messages. Receives the email address and the text of the message. Sender — no-reply@neibo.lv.</li>
 <li><strong>Expo</strong> (650 Industries, Inc., USA) — delivery of app updates and phone notifications. For updates it receives the technical details listed in section 2.9; for notifications — the phone’s token and the notification’s title and text (the category, title and street of the post), which it passes to Apple or Google.</li>
-<li><strong>Telegram</strong> (Telegram Messenger Inc.) — a message to moderators about a new report: the reason, the beginning of the post title (up to 80 characters) and the time. No identifiers of people are sent.</li>
+<li><strong>Telegram</strong> (Telegram Messenger Inc.) — a message to moderators about a new report: the reason, the beginning of the post title (up to 80 characters; for a comment report — the post under which the comment was left; a profile report has no title) and the time. No identifiers of people are sent.</li>
 <li><strong>OpenStreetMap Foundation</strong> (United Kingdom) — street name for the coordinates of a post’s location (the Nominatim service). The request comes from our server: OpenStreetMap receives only the coordinates, none of your data.</li>
 <li><strong>Apple</strong> — the Apple Maps map (the visible part of the map) and the system address lookup by coordinates, a fallback way to get an address. With Sign in with Apple — sign-in and revoking access when you delete your account (section 7). Delivery of notifications to iPhone (Apple Push Notification service).</li>
 <li><strong>Google</strong> — Sign in with Google, if you chose it; delivery of notifications to Android (Firebase Cloud Messaging).</li>
 <li><strong>Navigation apps</strong> (Apple Maps, Google Maps, Waze) — only when you tap “Route”. They receive the destination coordinates and then work under their own rules.</li>
+<li><strong>News from public sources</strong> (currently the Riga City Council website riga.lv) receive none of your data: our server fetches the news title and short text, and the item appears in the feed and on the map with a link to the original. The link opens the source’s website in your browser, where its own rules apply.</li>
 <li><strong>Public authorities</strong> — only when the law requires it: at the request of a court or the police, or if a post indicates a threat to people’s life or safety (Article 18 DSA).</li>
 </ul>
 <p>Apple and Google when you sign in, navigation apps and Telegram process data under their own rules and are responsible for it themselves.</p>
@@ -178,10 +181,11 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <li><strong>The draft of a published post</strong> — as long as the account exists.</li>
 <li><strong>The photo of a draft that was neither posted nor cancelled</strong> — deleted together with the draft, the same night.</li>
 <li><strong>The photo of a deleted post</strong> and other images no longer linked to anything — deleted by the nightly clean-up, usually on the first night; if there are many of them, over several nights.</li>
-<li><strong>Moderation log</strong> (posts and comments): for allowed items, the text and photo are erased after 30 days and the record after 90 days. For rejected items, a snapshot — the text and the photo the author uploaded — is kept for 6 months as the basis for the decision.</li>
+<li><strong>Moderation log</strong> (posts, comments and avatars): for allowed items, the text and photo are erased after 30 days and the record after 90 days. For rejected items, a snapshot — the text and the photo the author uploaded — is kept for 6 months as the basis for the decision.</li>
 <li><strong>Recognition log</strong> (who sent a photo for recognition and when, the model, the size of the request; no photo or text) — 90 days.</li>
 <li><strong>Translation log</strong> (who translated and when, the model, the size of the request; no text and no record of which post) — 90 days.</li>
 <li><strong>Phone notifications:</strong> the token, language, phone type and approximate area — while notifications are on; deleted when you turn them off or sign out. An area not updated for 30 days is erased. The log of sent notifications — 48 hours.</li>
+<li><strong>Profile reports</strong> — as long as both accounts exist: they are deleted together with the account of the person who reported or of the person reported.</li>
 <li><strong>Other people’s reports about your posts</strong> — no time limit; when your account is deleted, your identifier and the post title are erased from them.</li>
 <li><strong>Provider logs:</strong> server requests at Supabase — 7 days; the email log at Brevo — 1 month, the texts of emails are not stored; recognition and translation requests at Google — up to 55 days; at Expo and OpenStreetMap — under their own rules, they do not state a period.</li>
 </ul>
@@ -221,7 +225,8 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <p>We reply within one month. If a request is complex, the period may be extended by two more months — we will tell you so within the first month. The time we wait for your reply to our confirmation email does not count towards this period.</p>
 <h2>10. Automated decisions</h2>
 <ul>
-<li><strong>The check of posts</strong> (section 2.4) is automatic: if OpenAI finds unacceptable content, the post or comment is not published.</li>
+<li><strong>The check of posts and avatars</strong> (section 2.4) is automatic: if OpenAI finds unacceptable content, the post or comment is not published, and a new avatar is not set. If the check of a post did not happen, the post stays hidden from others until a retry or a moderator’s decision.</li>
+<li><strong>The nickname check</strong> against a list of unacceptable words is automatic: such a nickname cannot be saved, and you can choose another one.</li>
 <li><strong>Hiding after reports</strong> (section 2.5) is an automatic rule; the final decision is made by a moderator.</li>
 <li><strong>Photo recognition</strong> only suggests a category and description; you decide what to post.</li>
 </ul>
