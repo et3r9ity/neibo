@@ -36,13 +36,14 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <main>
 <nav class="langs"><a href="../../privacy/" hreflang="lv" lang="lv">Latviešu</a><span>English</span><a href="../../privacy/ru/" hreflang="ru" lang="ru">Русский</a></nav>
 <h1>Neibo Privacy Policy</h1>
-<p>Version of 21 December 2026.</p>
+<p>Version of 23 December 2026.</p>
 <h2>In short</h2>
 <ul>
 <li>Neibo is a map of Latvia where residents mark incidents and events. The app is run by SIA “Live City Network” — “we” below.</li>
 <li>Your posts are visible to all Neibo users, together with the point on the map, the photo and your nickname. Do not post what you are not ready to show everyone.</li>
 <li>You see your own location on the map. What goes to our server is the coordinates of your posts and the visible part of the map. If you turn on phone notifications, the server also knows your approximate area — about a kilometre, with no movement history.</li>
 <li>Google Gemini recognises the photo for a post — only if you allowed it (we ask before your first photo, and you can turn it off in Settings). When you tap “Show translation”, Gemini translates the text of a post into the language of the app. OpenAI checks the text and photo of a post, and the text of a comment, before they are sent.</li>
+<li>Neibo gives points, a level and medals for helping your neighbours. Everyone sees your points and level; you decide whether to show your medals.</li>
 <li>We do not sell data, show ads or track you across other apps.</li>
 <li>You can delete your account in the app: Profile → Settings → “Delete account”.</li>
 <li>Questions about your data — <a href="mailto:privacy@neibo.lv">privacy@neibo.lv</a>.</li>
@@ -78,44 +79,50 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <li>the point on the map and the address;</li>
 <li>the photo, if you added one;</li>
 <li>your identifier and nickname as the author;</li>
-<li>the time of posting and how long the mark counts as current;</li>
+<li>the time of posting, the start and end time of the event, if you gave them, and how long the mark counts as current;</li>
 <li>a flag that the post was prepared with AI suggestions.</li>
 </ul>
 <p>Before uploading, the app downsizes the photo and removes technical data (EXIF) from the file — for example, the phone model and the coordinates where the photo was taken.</p>
 <p>Why: to show the post on the map and in the feed. Legal basis — contract.</p>
 <p><strong>Translation.</strong> If a post is not in the language of the app, there is “Show translation” under it. When you tap it, the title and description of the post — without the photo and without anything about the author — are sent to Google Gemini for translation (section 4). We keep the translation so as not to translate the same text twice, and delete it together with the post. Legal basis — legitimate interests: letting neighbours read a post in their own language.</p>
+<p><strong>Additional photos.</strong> Once a post is published, its author or another person nearby can add a photo to it. We store the photo itself, the post it was added to, your identifier and the time. Your phone checks whether you are close enough: your location is not sent to the server. You can delete your photo at any time; if the post is deleted, all photos added to it are deleted too. Legal basis — contract.</p>
 <h3>2.3. Photo via “+” and recognition</h3>
 <p>When you take a photo by holding “+”, a draft is created even before you post: the photo, coordinates, address, time and how the photo was taken (holding, camera or gallery). The photo is sent for recognition (section 4). The result — a suggested category and description — is saved in the draft. Whether to post is up to you.</p>
 <p>If auto-posting is on (Settings → “Auto-posting”), a confidently recognised photo is posted after 5 seconds unless you tap “Cancel”. You can turn auto-posting off.</p>
 <p>Legal basis — contract.</p>
 <h3>2.4. Automatic check of posts and profiles</h3>
-<p>Before a post is published, its title, description and photo are checked automatically by the OpenAI moderation service. If it finds unacceptable content — for example, insults, threats or 18+ content — the post is not published, and the app shows the reason straight away. The text of a comment is checked the same way before it is sent; if the checking service is unavailable, the comment goes out without the check. If the check of a post did not happen (for example, the service was unavailable) or the text was changed after it, the post is saved hidden: you can see it, others cannot, until the check passes on a retry or a moderator opens the post.</p>
+<p>Before a post is published, its title, description and photo are checked automatically by the OpenAI moderation service, and the text also by our own filter. If the check finds unacceptable content — for example, incitement to hatred, threats or 18+ content — the post is not published, and the app shows the reason straight away. The text of a comment is checked the same way before it is sent; if the checking service does not respond, the comment is not published and the app offers to try again. If the check of a post did not happen (for example, the service was unavailable) or the text was changed after it, the post is saved hidden: you can see it, others cannot, until the check passes on a retry or a moderator opens the post. A photo added to a post is checked the same way: an unacceptable one is not added, and if the check did not happen, only you and the moderators see the photo until it does.</p>
 <p>A new avatar is checked by the same service: until it is checked, others see your previous avatar, and if the service finds the image unacceptable, the new avatar is not set. Your nickname is checked against a list of unacceptable words (swearing and insults in Russian, Latvian and English): such a nickname cannot be saved — choose another one.</p>
 <p>Legal basis — legitimate interests: protecting people and the service from illegal and offensive content. If you think the check got it wrong, write to <a href="mailto:hello@neibo.lv">hello@neibo.lv</a> — a person will review the decision.</p>
 <h3>2.5. Reports, blocking and bans</h3>
 <ul>
-<li><strong>Report.</strong> You can report another person’s post, comment or profile. We store who reported it, what was reported, the reason and the time, and for a profile report also the nickname at the time of the report. The author does not learn who reported them.</li>
-<li><strong>Hiding after reports.</strong> If two different accounts created more than a day ago report a post, it is hidden until a moderator decides.</li>
+<li><strong>Report.</strong> You can report another person’s post, a photo they added to a post, their comment or profile. We store who reported it, what was reported, the reason and the time, and for a profile report also the nickname at the time of the report. The author does not learn who reported them.</li>
+<li><strong>Hiding after reports.</strong> If two different accounts created more than a day ago report a post, it is hidden until a moderator decides. The same applies to a photo added to a post; a report from the author of the post does not count towards this.</li>
 <li><strong>Moderation.</strong> Reports are reviewed by moderators — people from the Neibo team. They receive a Telegram message about each new report (section 4).</li>
 <li><strong>Blocking.</strong> You can block another person: you will no longer see their posts and comments. They are not told.</li>
-<li><strong>Ban.</strong> For breaking the Terms of Use, a moderator can stop an account from posting, commenting and reacting.</li>
+<li><strong>Ban.</strong> For breaking the Terms of Use, a moderator can stop an account from posting, commenting, reacting and otherwise acting in the app; viewing the map and deleting your own content is still possible.</li>
 <li><strong>Profile reset.</strong> If a nickname or avatar breaks the Terms of Use, a moderator can reset the nickname (you will choose a new one the next time you sign in) and remove the avatar.</li>
+<li><strong>Decision log.</strong> For each moderation decision we store: who made it (a moderator or an automatic rule), what was decided and why, the moderator’s explanation and the reasons given in reports, whose content it was, its title (for a comment, the beginning of the text; for a profile, the nickname; a photo has no title), when we told you about the decision and whether you challenged it. Moderators see the whole log. You also see the decisions that restricted or restored your content or account — without the moderator’s name and without any information about who reported it.</li>
 </ul>
-<p>Legal basis — legitimate interests (order and safety in the service) and legal obligation: handling notices of illegal content (Article 16 DSA).</p>
+<p>Legal basis — legitimate interests (order and safety in the service, being able to check and defend our decisions) and legal obligation: handling notices of illegal content and explaining decisions to authors (Articles 16 and 17 DSA).</p>
 <h3>2.6. Activity in the app</h3>
 <ul>
 <li>comments and replies to them;</li>
 <li>reactions to posts and ratings of comments;</li>
 <li>views: which post you opened and when;</li>
 <li>confirmations and “still current” or “no longer” votes;</li>
+<li>suggestions about places: that a place is closed, that the opening hours or the point on the map are different, or a new place (name, type, address, point); when you sent the suggestion and what the moderator decided;</li>
 <li>following other people;</li>
+<li>the posts and places you saved, and when you saved them;</li>
+<li>notification history: who replied to your comment, commented on your post, added a photo or reaction to it, rated your comment or followed you, and whether the notification has been read;</li>
 <li>notification settings: radius, categories, quiet hours, whether phone notifications are on.</li>
 </ul>
-<p>Why: so that these features work — counters, “seen” marks, following. Legal basis — contract.</p>
+<p>Why: so that these features work — counters, “seen” marks, following, the list of notifications. Legal basis — contract.</p>
 <h3>2.7. Location</h3>
 <p>The app asks for location access while you are using it. Your location is used on the phone: to show you on the map, find what is happening nearby and suggest a point for a post. The exact coordinates of where you are are not sent to the server. What is sent:</p>
 <ul>
 <li>the coordinates of a post or draft (sections 2.2 and 2.3);</li>
+<li>the point you give when you correct a place or suggest a new one;</li>
 <li>the bounds of the visible part of the map — used to load posts and places;</li>
 <li>the coordinates of a post’s location — to OpenStreetMap (the Nominatim service) to get the street name. Our server sends the request, once per post; until it has found the street, the app takes it from Apple’s system address lookup;</li>
 <li>if you have turned on phone notifications — the approximate area where you are: coordinates rounded to hundredths of a degree (about a kilometre). A new area replaces the previous one; we keep no movement history.</li>
@@ -124,25 +131,39 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <p><strong>Location in background.</strong> On iPhone, you can turn on “Location in background” in notification settings. The app will then ask for “Always” location access, and your iPhone will wake the app when you have moved about a kilometre from the previous place — even if the app is closed. The app sends the new approximate area to the server and nothing else.</p>
 <p>Legal basis — contract. Notifications and “Location in background” can be turned off in notification settings, and location and notification access also in your iPhone settings. Without location access the app will not know where you are.</p>
 <h3>2.8. Camera and photos</h3>
-<p>The camera and photo picker are used only for a photo for a post. Only the photo you choose yourself leaves your gallery.</p>
+<p>The camera is used only for a photo for a post, and the photo picker for a photo for a post and for your avatar. Only the photo you choose yourself leaves your gallery.</p>
 <h3>2.9. Technical data</h3>
 <ul>
 <li>Each time the app contacts the server, the hosting provider (Supabase) receives the IP address and details of the request and keeps them in logs.</li>
 <li>The sign-in service keeps details of sessions: sign-in time, IP address, device or browser type.</li>
 <li>When the app checks for updates, the Expo service receives the IP address, platform, app version, a random installation identifier and — if the app crashed before that — the text of that error.</li>
+<li>To limit spam and overload, the server keeps for about a day a record of when you posted, commented, created a draft or opened a post.</li>
 </ul>
 <p>Why: to run and protect the service, find bugs and deliver updates. Legal basis — legitimate interests.</p>
 <p>The app has no analytics, no advertising identifiers and no separate crash reporting.</p>
-<h3>2.10. Writing to us</h3>
+<h3>2.10. Points, level and medals</h3>
+<p>Neibo automatically counts what you have done for your neighbours, including before this feature appeared. We do not collect new data about you for this; we use what is already listed above:</p>
+<ul>
+<li>points — for posts that others can see, for other people’s hearts and “still current” answers under them, and for photos you add to other people’s posts;</li>
+<li>level — based on the number of points;</li>
+<li>medals — for specific things: for example, for posts confirmed by others, for posts at night, in different neighbourhoods or during a weather warning, for correct “no longer” answers. For one medal we also look at the decision log (section 2.5): whether any of your posts has been removed.</li>
+</ul>
+<p>A medal can say something about your habits — for example, that you often post at night — and it stays even after the posts are deleted. That is why others see your medals only if you have allowed it (section 3).</p>
+<p>Why: to thank people who help their neighbours. Legal basis — legitimate interests. You can object and ask us not to count points for you: <a href="mailto:privacy@neibo.lv">privacy@neibo.lv</a>.</p>
+<h3>2.11. Writing to us</h3>
 <p>If you write to us, we keep the emails as long as needed to reply and to show that your request was handled. Legal basis — legitimate interests (answering enquiries), and legal obligation for requests about your data.</p>
 <h2>3. What others see</h2>
 <ul>
 <li><strong>Posts</strong> are visible to all Neibo users: the point on the map, address, photo, title, description, time and the author’s nickname.</li>
-<li><strong>Profile:</strong> others see your nickname, avatar and registration date. Your email, last opened time and data from Apple and Google are not visible to others.</li>
+<li><strong>A photo added to a post</strong> is seen by everyone who can see the post, together with the nickname of the person who added it and the time.</li>
+<li><strong>Profile:</strong> others see your nickname, avatar, registration date, the number of your posts and of the reactions and views they received, your points and level. Your email, last opened time and data from Apple and Google are not visible to others.</li>
+<li><strong>Points, level and medals:</strong> all Neibo users see your points and level — in your profile and next to your avatar. Others see your medals only if you have allowed it; you can allow it and hide them again in your profile at any time. You choose the medal next to your avatar, and everyone can see it — even if your other medals are hidden.</li>
 <li><strong>Comments</strong> are visible to everyone together with your nickname. Reactions and comment ratings are public: other users can find out who left them.</li>
 <li><strong>Following:</strong> only you see whom you follow; others see only the count.</li>
-<li><strong>Views, confirmations and votes</strong> are shown to others only as total counts.</li>
+<li><strong>Saved items:</strong> only you see what you have saved; the author of a post is not told.</li>
+<li><strong>Views, confirmations and votes</strong> are shown to others only as total counts. The medal for “no longer” answers shows that you have given many of them, but not on which posts.</li>
 <li><strong>Reports</strong> are seen only by moderators. Only you know whom you have blocked.</li>
+<li><strong>Suggestions about places</strong> are seen by you and the moderators. If a suggestion is accepted, everyone sees the correction or the new place itself, but not who suggested it.</li>
 </ul>
 <p>The point of a post is visible to everyone. If you post next to your home, it may reveal your address.</p>
 <h2>4. Who else receives data</h2>
@@ -150,15 +171,16 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <ul>
 <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapore) — database, sign-in, file storage and server functions. The data is stored in the EU, in Frankfurt (Germany).</li>
 <li><strong>Google Gemini</strong> (Google Cloud EMEA Limited, Ireland) — photo recognition and translation of posts. Recognition — only with your permission: we ask before your first photo, and you can withdraw it in Settings → “Photo recognition”. Receives a downsized photo (up to 1024 pixels on the long side), the local time the photo was taken and the address; returns a suggested category and description. Translation — when you tap “Show translation”: receives the title and description of the post, without the photo and without anything about the author; returns the translation. Google does not use this data to improve its products and keeps requests for up to 55 days only to detect abuse.</li>
-<li><strong>OpenAI</strong> (OpenAI Ireland Ltd., Ireland) — automatic check of posts, comments and avatars. Receives the title, description and photo of a post, the text of a comment and the image of a new avatar. Under OpenAI’s terms, moderation requests are not stored and are not used to train models.</li>
+<li><strong>OpenAI</strong> (OpenAI Ireland Ltd., Ireland) — automatic check of posts, comments and avatars. Receives the title, description and photo of a post, a photo added to a post, the text of a comment and the image of a new avatar. Under OpenAI’s terms, moderation requests are not stored and are not used to train models.</li>
 <li><strong>Brevo</strong> (Brevo SAS, France) — sign-in, email confirmation and password reset messages. Receives the email address and the text of the message. Sender — no-reply@neibo.lv.</li>
-<li><strong>Expo</strong> (650 Industries, Inc., USA) — delivery of app updates and phone notifications. For updates it receives the technical details listed in section 2.9; for notifications — the phone’s token and the notification’s title and text (the category, title and street of the post), which it passes to Apple or Google.</li>
-<li><strong>Telegram</strong> (Telegram Messenger Inc.) — a message to moderators about a new report: the reason, the beginning of the post title (up to 80 characters; for a comment report — the post under which the comment was left; a profile report has no title) and the time. No identifiers of people are sent.</li>
+<li><strong>Expo</strong> (650 Industries, Inc., USA) — delivery of app updates and phone notifications. For updates it receives the technical details listed in section 2.9; for notifications — the phone’s token and the notification’s title and text (the category, title and street of the post and, if given, the start time of the event), which it passes to Apple or Google.</li>
+<li><strong>Telegram</strong> (Telegram Messenger Inc.) — a message to moderators about a new report: the reason, the beginning of the post title (up to 80 characters; for a comment report — the post under which the comment was left; a report about a profile or an added photo has no title) and the time. No identifiers of people are sent.</li>
 <li><strong>OpenStreetMap Foundation</strong> (United Kingdom) — street name for the coordinates of a post’s location (the Nominatim service). The request comes from our server: OpenStreetMap receives only the coordinates, none of your data.</li>
 <li><strong>Apple</strong> — the Apple Maps map (the visible part of the map) and the system address lookup by coordinates, a fallback way to get an address. With Sign in with Apple — sign-in and revoking access when you delete your account (section 7). Delivery of notifications to iPhone (Apple Push Notification service).</li>
 <li><strong>Google</strong> — Sign in with Google, if you chose it; delivery of notifications to Android (Firebase Cloud Messaging).</li>
 <li><strong>Navigation apps</strong> (Apple Maps, Google Maps, Waze) — only when you tap “Route”. They receive the destination coordinates and then work under their own rules.</li>
 <li><strong>News from public sources</strong> (currently the Riga City Council website riga.lv) receive none of your data: our server fetches the news title and short text, and the item appears in the feed and on the map with a link to the original. The link opens the source’s website in your browser, where its own rules apply.</li>
+<li><strong>Official data on weather, roads and street repairs</strong> is fetched by our server from the portals data.gov.lv and transportdata.gov.lv; these portals receive none of your data.</li>
 <li><strong>Public authorities</strong> — only when the law requires it: at the request of a court or the police, or if a post indicates a threat to people’s life or safety (Article 18 DSA).</li>
 </ul>
 <p>Apple and Google when you sign in, navigation apps and Telegram process data under their own rules and are responsible for it themselves.</p>
@@ -174,33 +196,37 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <p>Telegram is also outside the EEA, but it receives only the reason for a report, the beginning of the post title and the time — no information about people.</p>
 <h2>6. How long we keep data</h2>
 <ul>
-<li><strong>Account, profile, posts, comments, reactions, views, following, blocks and your reports</strong> — as long as the account exists. You can delete your own post earlier.</li>
+<li><strong>Account, profile, posts, comments, reactions, views, following, saved items, photos you added, blocks and your reports</strong> — as long as the account exists. You can delete your own post earlier.</li>
+<li><strong>Points, level and medals</strong> — as long as the account exists. Points are recalculated: if you delete a post, its points disappear, but a medal you have already earned stays. If a medal has been removed, a record of that remains so that it is not awarded again; only moderators can see it.</li>
 <li><strong>Translations of posts</strong> — as long as the post exists. If the author edits the text, the translation of the previous text is deleted the following night.</li>
 <li><strong>A draft you neither posted nor cancelled</strong> — deleted on the first night after it is 25 hours old.</li>
 <li><strong>A cancelled draft</strong> — the photo is deleted immediately, the record after 30 days.</li>
 <li><strong>The draft of a published post</strong> — as long as the account exists.</li>
 <li><strong>The photo of a draft that was neither posted nor cancelled</strong> — deleted together with the draft, the same night.</li>
 <li><strong>The photo of a deleted post</strong> and other images no longer linked to anything — deleted by the nightly clean-up, usually on the first night; if there are many of them, over several nights.</li>
-<li><strong>Moderation log</strong> (posts, comments and avatars): for allowed items, the text and photo are erased after 30 days and the record after 90 days. For rejected items, a snapshot — the text and the photo the author uploaded — is kept for 6 months as the basis for the decision.</li>
+<li><strong>Moderation log</strong> (posts, added photos, comments and avatars): for allowed items, the text and photo are erased after 30 days and the record after 90 days. For rejected items, a snapshot — the text and the photo the author uploaded — is kept for 6 months as the basis for the decision.</li>
+<li><strong>Decision log</strong> (section 2.5) — 6 months from the day of the decision or, if later, the day we told you about it; if the decision has been challenged — until the review is finished.</li>
 <li><strong>Recognition log</strong> (who sent a photo for recognition and when, the model, the size of the request; no photo or text) — 90 days.</li>
 <li><strong>Translation log</strong> (who translated and when, the model, the size of the request; no text and no record of which post) — 90 days.</li>
 <li><strong>Phone notifications:</strong> the token, language, phone type and approximate area — while notifications are on; deleted when you turn them off or sign out. An area not updated for 30 days is erased. The log of sent notifications — 48 hours.</li>
+<li><strong>Notification history</strong> — 90 days from the last change to an entry; it is deleted together with your account. If the person the latest news in an entry is about deletes their account, that entry is deleted together with it.</li>
 <li><strong>Profile reports</strong> — as long as both accounts exist: they are deleted together with the account of the person who reported or of the person reported.</li>
 <li><strong>Other people’s reports about your posts</strong> — no time limit; when your account is deleted, your identifier and the post title are erased from them.</li>
+<li><strong>Suggestions about places</strong> — until a moderator decides or until you withdraw them. 90 days after the decision, rejected ones are deleted and your identifier is erased from accepted ones; the correction or the place itself stays in the catalogue.</li>
 <li><strong>Provider logs:</strong> server requests at Supabase — 7 days; the email log at Brevo — 1 month, the texts of emails are not stored; recognition and translation requests at Google — up to 55 days; at Expo and OpenStreetMap — under their own rules, they do not state a period.</li>
 </ul>
 <h2>7. Deleting your account</h2>
 <p>You can delete your account in the app: Profile → Settings → “Delete account”.</p>
 <ul>
-<li><strong>Deleted immediately:</strong> your profile, posts (together with other people’s comments and reactions under them), drafts, your comments with the replies to them, reactions, ratings, views, confirmations, votes, your reports, following and blocks in both directions, notification settings and the sign-in account itself.</li>
-<li><strong>Files</strong> — photos of posts and drafts and your avatar — are deleted within 24 hours.</li>
+<li><strong>Deleted immediately:</strong> your profile, posts (together with other people’s comments, reactions and photos under them), drafts, your comments with the replies to them, reactions, ratings, views, confirmations, votes, your reports, following and blocks in both directions, saved items, your photos on other people’s posts, points, level and medals, undecided and rejected suggestions about places, notification history, notification settings and the sign-in account itself.</li>
+<li><strong>Files</strong> — photos of posts and drafts, your photos on other people’s posts and your avatar — are deleted within 24 hours.</li>
 <li><strong>If you signed in with Apple</strong>, before deletion the app will ask you to confirm Sign in with Apple once more: this is how we revoke Neibo’s access to your Apple ID. If revoking fails, the account is not deleted — try again later or write to us.</li>
-<li><strong>What remains after deletion:</strong><ul><li>the moderation log — for the periods in section 6; it is needed to show why a decision was made;</li><li>the recognition log — up to 90 days; it contains no photos or text, and after the account is deleted it does not lead to anyone;</li><li>the translation log — up to 90 days; it contains no text and no posts, and after the account is deleted it does not lead to anyone;</li><li>other people’s reports about your posts — as those people’s records, without your identifier and the title.</li></ul></li>
+<li><strong>What remains after deletion:</strong><ul><li>the moderation log — for the periods in section 6; it is needed to show why a decision was made;</li><li>the decision log — until the end of the period in section 6, without your nickname and identifier, without the title or comment text and without the moderator’s explanation; what remains is the decision and post numbers, the date, the action, the reason and the reasons given in reports. It is needed to check the decision if it is challenged;</li><li>the recognition log — up to 90 days; it contains no photos or text, and after the account is deleted it does not lead to anyone;</li><li>the translation log — up to 90 days; it contains no text and no posts, and after the account is deleted it does not lead to anyone;</li><li>accepted suggestions about places — in the catalogue as information about the place, without your identifier;</li><li>other people’s reports about your posts — as those people’s records, without your identifier and the title.</li></ul></li>
 </ul>
 <p>Neibo team accounts cannot be deleted in the app: their role is removed first.</p>
 <p><strong>Guest accounts from the alpha.</strong> Before Neibo 1.0, you could sign in as a guest — without email, Apple or Google. On the day version 1.0 is released, guest accounts are deleted the same way as when you delete your account: together with posts, comments and everything else listed above. What remains is the same as after deleting an account — above all the moderation log, for the periods in section 6: the snapshot of a rejected post is kept there for 6 months as the basis for the decision. A guest who added email, Apple or Google to the account before that day keeps the account, nickname and posts.</p>
 <h2>8. If you appear in someone else’s post</h2>
-<p>If you recognise yourself, your car or your home in someone else’s post, or it contains information about you, report the post in the app or write to <a href="mailto:privacy@neibo.lv">privacy@neibo.lv</a>: describe which post it is, where and when it appeared. We will check it and hide or delete it if there is no legal basis for it.</p>
+<p>If you recognise yourself, your car or your home in someone else’s post or in a photo added to it, or it contains information about you, report the post in the app or write to <a href="mailto:privacy@neibo.lv">privacy@neibo.lv</a>: describe which post it is, where and when it appeared. We will check it and hide or delete it if there is no legal basis for it.</p>
 <h2>9. Your rights</h2>
 <p>You can:</p>
 <ul>
@@ -225,10 +251,11 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <p>We reply within one month. If a request is complex, the period may be extended by two more months — we will tell you so within the first month. The time we wait for your reply to our confirmation email does not count towards this period.</p>
 <h2>10. Automated decisions</h2>
 <ul>
-<li><strong>The check of posts and avatars</strong> (section 2.4) is automatic: if OpenAI finds unacceptable content, the post or comment is not published, and a new avatar is not set. If the check of a post did not happen, the post stays hidden from others until a retry or a moderator’s decision.</li>
+<li><strong>The check of posts and avatars</strong> (section 2.4) is automatic: if OpenAI or our own filter finds unacceptable content, the post or comment is not published, the photo is not added, and a new avatar is not set. If the check of a post did not happen, the post stays hidden from others until a retry or a moderator’s decision.</li>
 <li><strong>The nickname check</strong> against a list of unacceptable words is automatic: such a nickname cannot be saved, and you can choose another one.</li>
 <li><strong>Hiding after reports</strong> (section 2.5) is an automatic rule; the final decision is made by a moderator.</li>
 <li><strong>Photo recognition</strong> only suggests a category and description; you decide what to post.</li>
+<li><strong>Points, level and medals</strong> (section 2.10) are counted automatically. They do not give you or take away any rights in the app.</li>
 </ul>
 <p>You can challenge any such decision: write to <a href="mailto:hello@neibo.lv">hello@neibo.lv</a>, and a person will review it. There is no profiling for advertising.</p>
 <h2>11. Children</h2>
