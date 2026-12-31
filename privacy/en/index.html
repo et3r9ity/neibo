@@ -42,7 +42,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <li>Neibo is a map of Latvia where residents mark incidents and events. The app is run by SIA “Live City Network” — “we” below.</li>
 <li>Your posts are visible to all Neibo users, together with the point on the map, the photo and your nickname. Do not post what you are not ready to show everyone.</li>
 <li>If you reply, comment, add a photo to someone’s post or follow someone, that person gets a notification with your nickname and avatar.</li>
-<li>You see your own location on the map. What goes to our server is the coordinates of your posts and the visible part of the map. If you turn on notifications about events nearby, the server also knows your approximate area — about a kilometre, with no movement history.</li>
+<li>You see your own location on the map. What goes to our server is the coordinates of your posts and, if you choose “Nearby” in the feed filter, the approximate area around you. If you turn on notifications about events nearby, the server also knows your approximate area — about a kilometre, with no movement history. If you allowed “Always” access, the area is also updated when the app is closed.</li>
 <li>Google Gemini recognises the photo for a post to suggest a category and description. Recognition is on by default; you can turn it off at any time: Settings → “Photo recognition”. When you tap “Show translation”, Gemini translates the text of a post into the language of the app. OpenAI checks the text and photo of a post, and the text of a comment, before they are sent.</li>
 <li>Neibo gives points, a level and medals for helping your neighbours. Everyone sees your points and level; you decide whether to show your medals.</li>
 <li>We do not sell data, show ads or track you across other apps.</li>
@@ -59,6 +59,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <p>Every processing activity has a legal basis under Article 6 of the General Data Protection Regulation (GDPR):</p>
 <ul>
 <li><strong>contract</strong> — without this data, the feature you use does not work (Article 6(1)(b));</li>
+<li><strong>consent</strong> — only for location in the background (section 2.7); you can withdraw it at any time (Article 6(1)(a));</li>
 <li><strong>legitimate interests</strong> — safety and order in the service; each section names the specific interest (Article 6(1)(f));</li>
 <li><strong>legal obligation</strong> — what the law requires, for example the Digital Services Act (DSA) (Article 6(1)(c)).</li>
 </ul>
@@ -121,17 +122,17 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <p>Why: so that these features work — counters, “seen” marks, following, the list of notifications. Legal basis — contract.</p>
 <p>Moderators can see who opened a post and when. This is needed to find inflated view counts and fake accounts. Legal basis — legitimate interests: making sure the counters can be trusted.</p>
 <h3>2.7. Location</h3>
-<p>The app asks for location access while you are using it. Your location is used on the phone: to show you on the map, find what is happening nearby and suggest a point for a post. The exact coordinates of where you are are not sent to our server. When you open a place’s page, the app asks Apple for the way there: Apple receives your coordinates and those of the place; we do not receive them. What is sent to our server and to third-party services:</p>
+<p>The app asks for location access while you are using it and, on iPhone, after you allow notifications, also for “Always” access (see “Location in background” below). Your location is used on the phone: to show you on the map, find what is happening nearby and suggest a point for a post. The exact coordinates of where you are are not sent to our server. When you open a place’s page, the app asks Apple for the way there: Apple receives your coordinates and those of the place; we do not receive them. What is sent to our server and to third-party services:</p>
 <ul>
 <li>the coordinates of a post or draft (sections 2.2 and 2.3);</li>
 <li>the point you give when you correct a place or suggest a new one;</li>
-<li>the bounds of the visible part of the map — used to load posts and places;</li>
+<li>if you choose “Nearby” in the feed filter — the bounds of the area around you, rounded to hundredths of a degree (about a kilometre); they stay in the request log for 7 days;</li>
 <li>the coordinates of a post’s location — to OpenStreetMap (the Nominatim service) to get the street name. Our server sends the request, once per post; until it has found the street, the app takes it from Apple’s system address lookup;</li>
 <li>if you have turned on notifications about events nearby — the approximate area where you are: coordinates rounded to hundredths of a degree (about a kilometre). A new area replaces the previous one; we keep no movement history.</li>
 </ul>
 <p><strong>Phone notifications.</strong> You can turn them on in notification settings. We then keep your phone’s notification token (issued by Apple or Google), the app language and the phone type (iPhone or Android), and, if the “Nearby” type is on, your approximate area. When someone posts an event, the server picks the people whose area is within their radius, taking into account their chosen categories. You also get a notification when someone replies to your comment, comments on your post, adds a photo to it or follows you. During quiet hours notifications arrive without sound but still show on the screen. Each type of notification can be turned off separately. So as not to send the same one twice and to check that delivery works, we keep a record of which notification went to which phone for 48 hours and delete it the following night. The area is updated when you open the app. Turn “Nearby” off and we erase it; the other notifications stay.</p>
-<p><strong>Location in background.</strong> On iPhone, if the “Nearby” type is on, you can turn on “Location in background” in notification settings. The app will then ask for “Always” location access, and your iPhone will wake the app when you have moved about a kilometre from the previous place — even if the app is closed. The app sends the new approximate area to the server and nothing else.</p>
-<p>Legal basis — contract. Notifications and “Location in background” can be turned off in notification settings, and location and notification access also in your iPhone settings. Without location access the app will not know where you are.</p>
+<p><strong>Location in background.</strong> If you have an iPhone, the “Nearby” type is on and you have allowed the app your precise location, it asks for “Always” access right after you allow notifications. If notifications were already on, it asks separately. With this access your iPhone wakes the app when you have moved about a kilometre from the previous place — even if the app is closed. The app sends the new approximate area to the server; the server keeps it, the time and a note that it came from the background. You don’t have to allow “Always”: notifications about events nearby will then be about the area where you last opened the app.</p>
+<p>Legal basis — contract; for location in the background — your consent, which you give in the iPhone window and can withdraw at any time in your iPhone settings. Notifications can be turned off in notification settings; turning the “Nearby” type off also turns location in the background off. Location and notification access can be turned off in your iPhone settings. Without location access the app will not know where you are.</p>
 <h3>2.8. Camera and photos</h3>
 <p>The camera is used only for a photo for a post, and the photo picker for a photo for a post and for your avatar. Only the photo you choose yourself leaves your gallery.</p>
 <h3>2.9. Technical data</h3>
@@ -153,7 +154,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <p>A medal can say something about your habits — for example, that you often post at night — and it stays even after the posts are deleted. That is why others see your medals only if you have allowed it (section 3).</p>
 <p>Why: to thank people who help their neighbours. Legal basis — legitimate interests. You can object and ask us not to count points for you: <a href="mailto:privacy@neibo.lv">privacy@neibo.lv</a>.</p>
 <h3>2.11. Writing to us</h3>
-<p>If you write to us, we keep the emails as long as needed to reply and to show that your request was handled. Legal basis — legitimate interests (answering enquiries), and legal obligation for requests about your data.</p>
+<p>If you write to us, we keep the emails until the matter is resolved, and requests about your data for 5 more years, to show that they were handled. Legal basis — legitimate interests (answering enquiries), and legal obligation for requests about your data.</p>
 <h2>3. What others see</h2>
 <ul>
 <li><strong>Posts</strong> are visible to all Neibo users: the point on the map, address, photo, title, description, time and the author’s nickname.</li>
@@ -167,7 +168,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <li><strong>Reports</strong> are seen only by moderators. Only you know whom you have blocked.</li>
 <li><strong>Suggestions about places</strong> are seen by you and the moderators. If a suggestion is accepted, everyone sees the correction or the new place itself, but not who suggested it.</li>
 </ul>
-<p>The point of a post is visible to everyone. If you post next to your home, it may reveal your address.</p>
+<p>The point of a post is visible to everyone. If you post next to your home, it may reveal your address. Anyone with the direct link can open a photo or avatar file, even without an account and even if the post is hidden.</p>
 <h2>4. Who else receives data</h2>
 <p>Data is received only by those who help us run the service under a contract with us (data processors), and by services you choose to use yourself.</p>
 <ul>
@@ -175,7 +176,9 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <li><strong>Google Gemini</strong> (Google Cloud EMEA Limited, Ireland) — photo recognition and translation of posts. Recognition is on by default, as stated under the sign-in buttons. You can turn it off in Settings → “Photo recognition”: the photo is then not sent to Gemini. Receives a downsized photo (up to 1024 pixels on the long side), the local time the photo was taken and the address; returns a suggested category and description. Translation — when you tap “Show translation”: receives the title and description of the post, without the photo and without anything about the author; returns the translation. Google does not use this data to improve its products and keeps requests for up to 55 days only to detect abuse.</li>
 <li><strong>OpenAI</strong> (OpenAI Ireland Ltd., Ireland) — automatic check of posts, comments and avatars. Receives the title, description and photo of a post, a photo added to a post, the text of a comment and the image of a new avatar. Under OpenAI’s terms, moderation requests are not stored and are not used to train models.</li>
 <li><strong>Brevo</strong> (Brevo SAS, France) — sign-in, email confirmation and password reset messages. Receives the email address and the text of the message. Sender — no-reply@neibo.lv.</li>
-<li><strong>Expo</strong> (650 Industries, Inc., USA) — delivery of app updates and phone notifications. For updates it receives the technical details listed in section 2.9; for notifications — the phone’s token, the identifiers of the notification and of the post, comment or profile that a tap opens, the notification’s title and text (about an event nearby — the title and street of the post, its description or the beginning of it and, if given, the start time of the event; about a reply or comment — its author’s nickname, the beginning of the text, up to 140 characters, and the post’s title; about an added photo — the nickname and the post’s title; about a new follower — the nickname and the number of your followers) and links to pictures: the avatar of the author or follower, the photo of the post or a photo added to it. Expo passes all of this to Apple or Google. The pictures themselves do not go through them: the phone downloads them by link from our file storage (Supabase). The link contains the identifier of the person who uploaded the picture; the link to the photo works only for a short time.</li>
+<li><strong>Google Workspace</strong> (Google Cloud EMEA Limited, Ireland) — our email. Receives your messages to us and our replies.</li>
+<li><strong>GitHub</strong> (GitHub, Inc., USA) — hosting of the website neibo.lv. Receives the visitor’s IP address.</li>
+<li><strong>Expo</strong> (650 Industries, Inc., USA) — delivery of app updates and phone notifications. For updates it receives the technical details listed in section 2.9; for notifications — the phone’s token, the identifiers of the notification and of the post, comment or profile that a tap opens, the notification’s title and text (about an event nearby — the title and street of the post, its description or the beginning of it and, if given, the start time of the event; about a reply or comment — its author’s nickname, the beginning of the text, up to 140 characters, and the post’s title; about an added photo — the nickname and the post’s title; about a new follower — the nickname and the number of your followers) and links to pictures: the avatar of the author or follower, the photo of the post or a photo added to it. Expo passes all of this to Apple or Google. The pictures themselves do not go through them: the phone downloads them by link from our file storage (Supabase). The link contains the identifier of the person who uploaded the picture.</li>
 <li><strong>Telegram</strong> (Telegram Messenger Inc.) — a message to moderators about a new report: the reason, the beginning of the post title (up to 80 characters; for a comment report — the post under which the comment was left; a report about a profile or an added photo has no title) and the time. No identifiers of people are sent.</li>
 <li><strong>OpenStreetMap Foundation</strong> (United Kingdom) — street name for the coordinates of a post’s location (the Nominatim service). The request comes from our server: OpenStreetMap receives only the coordinates, none of your data.</li>
 <li><strong>Apple</strong> — the Apple Maps map (the visible part of the map), the way to a place on its page (your coordinates and those of the place) and the system address lookup by coordinates, a fallback way to get an address. With Sign in with Apple — sign-in and revoking access when you delete your account (section 7). Delivery of notifications to iPhone (Apple Push Notification service).</li>
@@ -185,10 +188,10 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <li><strong>Official data on weather, roads and street repairs</strong> is fetched by our server from the portals data.gov.lv and transportdata.gov.lv; these portals receive none of your data.</li>
 <li><strong>Public authorities</strong> — only when the law requires it: at the request of a court or the police, or if a post indicates a threat to people’s life or safety (Article 18 DSA).</li>
 </ul>
-<p>Apple and Google when you sign in, navigation apps and Telegram process data under their own rules and are responsible for it themselves.</p>
+<p>Apple and Google when you sign in, navigation apps, GitHub and Telegram process data under their own rules and are responsible for it themselves.</p>
 <p>We do not sell data, pass it to advertisers or use it for advertising.</p>
 <h2>5. Transfers outside the EU</h2>
-<p>Some processors are located outside the European Economic Area or may access data from there: Supabase (Singapore, subcontractors in the USA), Google, OpenAI and Expo (USA), OpenStreetMap Foundation (United Kingdom).</p>
+<p>Some recipients are located outside the European Economic Area or may access data from there: Supabase (Singapore, subcontractors in the USA), Google, OpenAI, Expo and GitHub (USA), OpenStreetMap Foundation (United Kingdom).</p>
 <p>Such transfers take place:</p>
 <ul>
 <li>on the basis of a European Commission adequacy decision — for the United Kingdom and for US companies that have joined the EU-U.S. Data Privacy Framework (Article 45 GDPR);</li>
@@ -198,7 +201,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <p>Telegram is also outside the EEA, but it receives only the reason for a report, the beginning of the post title and the time — no information about people.</p>
 <h2>6. How long we keep data</h2>
 <ul>
-<li><strong>Account, profile, posts, comments, reactions, views, following, saved items, photos you added, blocks and your reports</strong> — as long as the account exists. You can delete your own post earlier.</li>
+<li><strong>Account, profile, posts, comments, reactions, views, following, saved items, photos you added, blocks and your reports</strong> — as long as the account exists. You can delete your own post earlier. If a photo you added was hidden after reports or removed by a moderator, a record of that stays until your account is deleted, so that the photo is not added again.</li>
 <li><strong>Points, level and medals</strong> — as long as the account exists. Points are recalculated: if you delete a post, its points disappear, but a medal you have already earned stays. If a medal has been removed, a record of that remains so that it is not awarded again; only moderators can see it.</li>
 <li><strong>Translations of posts</strong> — as long as the post exists. If the author edits the text, the translation of the previous text is deleted the following night.</li>
 <li><strong>A draft you neither posted nor cancelled</strong> — deleted on the first night after it is 25 hours old.</li>
@@ -210,12 +213,14 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 <li><strong>Decision log</strong> (section 2.5) — 6 months from the day of the decision or, if later, the day we told you about it; if the decision has been challenged — until the review is finished.</li>
 <li><strong>Recognition log</strong> (who sent a photo for recognition and when, the model, the size of the request; no photo or text) — 90 days.</li>
 <li><strong>Translation log</strong> (who translated and when, the model, the size of the request; no text and no record of which post) — 90 days.</li>
-<li><strong>Phone notifications:</strong> the token, language and phone type — while notifications are on; deleted when you turn them off or sign out. The approximate area — while the “Nearby” type is on; an area not updated for 30 days is erased. The log of sent notifications — 48 hours, then deleted the following night.</li>
+<li><strong>Phone notifications:</strong> the token, language and phone type — while notifications are on; deleted when you turn them off or sign out. If notifications stop getting through, for example because the app was deleted, we erase this data after 30 days; if you blocked them in your iPhone settings, when you next open Neibo. The approximate area — while the “Nearby” type is on; an area not updated for 30 days is erased. The log of sent notifications — 48 hours, then deleted the following night.</li>
 <li><strong>Notification history</strong> — 90 days from the last change to an entry; it is deleted together with your account. If the person the latest news in an entry is about deletes their account, that entry is deleted together with it.</li>
 <li><strong>Profile reports</strong> — as long as both accounts exist: they are deleted together with the account of the person who reported or of the person reported.</li>
 <li><strong>Other people’s reports about your posts</strong> — no time limit; when your account is deleted, your identifier and the post title are erased from them.</li>
 <li><strong>Suggestions about places</strong> — until a moderator decides or until you withdraw them. 90 days after the decision, rejected ones are deleted and your identifier is erased from accepted ones; the correction or the place itself stays in the catalogue.</li>
 <li><strong>Provider logs:</strong> server requests at Supabase — 7 days; the email log at Brevo — 1 month, the texts of emails are not stored; recognition and translation requests at Google — up to 55 days; at Expo and OpenStreetMap — under their own rules, they do not state a period. Expo keeps the content of a notification only until it is delivered.</li>
+<li><strong>Sign-in session</strong> (section 2.9) — until you sign out on that phone or delete your account.</li>
+<li><strong>Database backups</strong> — 7 days: until then they still contain deleted data, including a deleted account. They contain no photos.</li>
 </ul>
 <h2>7. Deleting your account</h2>
 <p>You can delete your account in the app: Profile → Settings → “Delete account”.</p>
